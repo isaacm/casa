@@ -238,6 +238,9 @@ GEM
       activerecord (>= 4.0.0)
     globalid (1.4.0)
       activesupport (>= 6.1)
+    google-protobuf (4.34.2)
+      bigdecimal
+      rake (~> 13.3)
     google-protobuf (4.34.2-arm64-darwin)
       bigdecimal
       rake (~> 13.3)
@@ -313,6 +316,7 @@ GEM
       json_schemer (>= 2.4)
     method_source (1.1.0)
     mini_mime (1.1.5)
+    mini_portile2 (2.8.9)
     minitest (6.0.6)
       drb (~> 2.0)
       prism (~> 1.5)
@@ -330,6 +334,9 @@ GEM
     net-smtp (0.5.2)
       net-protocol
     nio4r (2.7.5)
+    nokogiri (1.19.4)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.19.4-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.19.4-x86_64-darwin)
@@ -374,7 +381,10 @@ GEM
       opentelemetry-api (~> 1.0)
     orm_adapter (0.5.0)
     ostruct (0.6.3)
-    pagy (9.4.0)
+    pagy (43.8.8)
+      json
+      uri
+      yaml
     parallel (2.3.0)
     parallel_tests (5.8.0)
       parallel
@@ -662,6 +672,7 @@ GEM
       railties (>= 3.0.7)
     xpath (3.2.0)
       nokogiri (~> 1.8)
+    yaml (0.4.0)
     zeitwerk (2.8.3)
 
 PLATFORMS
